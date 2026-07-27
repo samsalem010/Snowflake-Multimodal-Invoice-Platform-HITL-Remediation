@@ -1,0 +1,14 @@
+==================================================
+INVOICE: INV-1977
+Vendor Name: Apex Logistics
+Invoice Date: 2026-07-15
+==================================================
+Line Items:
+1. Software License Subscription - Qty: 1 - Price: $1716.58
+2. Premium Technical Support     - Qty: 1 - Price: $735.68
+
+--------------------------------------------------
+Total Amount Due: $2452.26
+Payment Terms: Net 30
+Thank you for your business!
+==================================================

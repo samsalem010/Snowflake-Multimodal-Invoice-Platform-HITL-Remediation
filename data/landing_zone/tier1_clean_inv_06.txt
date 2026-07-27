@@ -1,0 +1,14 @@
+==================================================
+INVOICE: INV-8730
+Vendor Name: Global Supplies LLC
+Invoice Date: 2026-06-25
+==================================================
+Line Items:
+1. Software License Subscription - Qty: 1 - Price: $535.79
+2. Premium Technical Support     - Qty: 1 - Price: $229.63
+
+--------------------------------------------------
+Total Amount Due: $765.42
+Payment Terms: Net 30
+Thank you for your business!
+==================================================

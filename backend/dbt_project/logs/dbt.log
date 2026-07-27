@@ -1,0 +1,520 @@
+[0m11:24:55.775083 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1135bc440>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x114bda850>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x114bdaad0>]}
+
+
+============================== 11:24:55.783996 | ea364bfb-2fe4-40bc-96dd-ee4840588c8f ==============================
+[0m11:24:55.783996 [info ] [MainThread]: Running with dbt=1.12.0
+[0m11:24:55.784981 [debug] [MainThread]: running dbt with arguments {'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'log_format': 'default', 'use_experimental_parser': 'False', 'maximum_seed_size_mib': '1', 'use_colors': 'True', 'no_print': 'None', 'partial_parse': 'True', 'invocation_command': 'dbt run --profiles-dir .', 'printer_width': '80', 'log_path': '/Users/dev/Downloads/Data/dbt_project/logs', 'empty': 'False', 'static_parser': 'True', 'write_json': 'True', 'debug': 'False', 'warn_error': 'None', 'quiet': 'False', 'send_anonymous_usage_stats': 'True', 'target_path': 'None', 'profiles_dir': '.', 'cache_selected_only': 'False', 'version_check': 'True', 'hints_enabled': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'fail_fast': 'False', 'indirect_selection': 'eager'}
+[0m11:24:57.576933 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m11:24:57.577697 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m11:24:57.578312 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m11:24:58.068648 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'ea364bfb-2fe4-40bc-96dd-ee4840588c8f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x12232f100>]}
+[0m11:24:58.190336 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'ea364bfb-2fe4-40bc-96dd-ee4840588c8f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x122743680>]}
+[0m11:24:58.192481 [info ] [MainThread]: Registered adapter: snowflake=1.12.0
+[0m11:24:58.390326 [debug] [MainThread]: checksum: 873fdb072b11a2d3b9a9b24c47fb5b5b6b67a9e90d0272e6d736d9f655e7024c, vars: {}, profile: snowflake_profile, target: dev, version: 1.12.0
+[0m11:24:58.391847 [info ] [MainThread]: Unable to do partial parsing because saved manifest not found. Starting full parse.
+[0m11:24:58.392481 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'partial_parser', 'label': 'ea364bfb-2fe4-40bc-96dd-ee4840588c8f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x12296c250>]}
+[0m11:25:01.554409 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'ea364bfb-2fe4-40bc-96dd-ee4840588c8f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1148ff890>]}
+[0m11:25:01.743671 [debug] [MainThread]: Wrote artifact WritableManifest to /Users/dev/Downloads/Data/dbt_project/target/manifest.json
+[0m11:25:01.748637 [debug] [MainThread]: Wrote artifact SemanticManifest to /Users/dev/Downloads/Data/dbt_project/target/semantic_manifest.json
+[0m11:25:01.794014 [debug] [MainThread]: Wrote artifact OsiDocument to /Users/dev/Downloads/Data/dbt_project/target/osi_document.json
+[0m11:25:01.810592 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'ea364bfb-2fe4-40bc-96dd-ee4840588c8f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x125f5a510>]}
+[0m11:25:01.811431 [info ] [MainThread]: Found 2 models, 4 data tests, 1 source, 545 macros
+[0m11:25:01.812001 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'ea364bfb-2fe4-40bc-96dd-ee4840588c8f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x12621ec30>]}
+[0m11:25:01.815342 [info ] [MainThread]: 
+[0m11:25:01.815929 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m11:25:01.816441 [info ] [MainThread]: 
+[0m11:25:01.817220 [debug] [MainThread]: Acquiring new snowflake connection 'master'
+[0m11:25:01.824625 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_INVOICE_DB'
+[0m11:25:01.848164 [debug] [ThreadPool]: Using snowflake connection "list_INVOICE_DB"
+[0m11:25:01.848800 [debug] [ThreadPool]: On list_INVOICE_DB: show terse schemas in database INVOICE_DB
+    limit 10000
+/* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "snowflake_profile", "target_name": "dev", "connection_name": "list_INVOICE_DB"} */
+[0m11:25:01.849372 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m11:25:03.376860 [debug] [ThreadPool]: SQL status: SUCCESS 2 in 1.527 seconds
+[0m11:25:03.381056 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_INVOICE_DB, now list_INVOICE_DB_PUBLIC)
+[0m11:25:03.399941 [debug] [ThreadPool]: Using snowflake connection "list_INVOICE_DB_PUBLIC"
+[0m11:25:03.400536 [debug] [ThreadPool]: On list_INVOICE_DB_PUBLIC: show objects in INVOICE_DB.PUBLIC
+    limit 10000
+    
+
+/* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "snowflake_profile", "target_name": "dev", "connection_name": "list_INVOICE_DB_PUBLIC"} */;
+[0m11:25:03.646522 [debug] [ThreadPool]: SQL status: SUCCESS 8 in 0.245 seconds
+[0m11:25:03.655704 [debug] [ThreadPool]: Using snowflake connection "list_INVOICE_DB_PUBLIC"
+[0m11:25:03.656299 [debug] [ThreadPool]: On list_INVOICE_DB_PUBLIC: show user functions in INVOICE_DB.PUBLIC
+/* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "snowflake_profile", "target_name": "dev", "connection_name": "list_INVOICE_DB_PUBLIC"} */
+[0m11:25:03.821472 [debug] [ThreadPool]: SQL status: SUCCESS 0 in 0.165 seconds
+[0m11:25:03.826849 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'ea364bfb-2fe4-40bc-96dd-ee4840588c8f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1261cb7d0>]}
+[0m11:25:03.836210 [debug] [Thread-2 (]: Began running node model.invoice_analytics.gold_fct_invoices
+[0m11:25:03.837696 [info ] [Thread-2 (]: 1 of 2 START sql table model PUBLIC.gold_fct_invoices .......................... [RUN]
+[0m11:25:03.838472 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly list_INVOICE_DB_PUBLIC, now model.invoice_analytics.gold_fct_invoices)
+[0m11:25:03.839075 [debug] [Thread-2 (]: Began compiling node model.invoice_analytics.gold_fct_invoices
+[0m11:25:03.836929 [debug] [Thread-3 (]: Began running node model.invoice_analytics.gold_quality_metrics
+[0m11:25:03.850546 [info ] [Thread-3 (]: 2 of 2 START sql table model PUBLIC.gold_quality_metrics ....................... [RUN]
+[0m11:25:03.851461 [debug] [Thread-3 (]: Acquiring new snowflake connection 'model.invoice_analytics.gold_quality_metrics'
+[0m11:25:03.852153 [debug] [Thread-3 (]: Began compiling node model.invoice_analytics.gold_quality_metrics
+[0m11:25:03.855295 [debug] [Thread-3 (]: Writing injected SQL for node "model.invoice_analytics.gold_quality_metrics"
+[0m11:25:03.849765 [debug] [Thread-2 (]: Writing injected SQL for node "model.invoice_analytics.gold_fct_invoices"
+[0m11:25:03.857041 [debug] [Thread-2 (]: Began executing node model.invoice_analytics.gold_fct_invoices
+[0m11:25:03.862968 [debug] [Thread-3 (]: Began executing node model.invoice_analytics.gold_quality_metrics
+[0m11:25:03.970970 [debug] [Thread-3 (]: Writing runtime sql for node "model.invoice_analytics.gold_quality_metrics"
+[0m11:25:03.973337 [debug] [Thread-2 (]: Writing runtime sql for node "model.invoice_analytics.gold_fct_invoices"
+[0m11:25:03.975936 [debug] [Thread-2 (]: Using snowflake connection "model.invoice_analytics.gold_fct_invoices"
+[0m11:25:03.976595 [debug] [Thread-2 (]: On model.invoice_analytics.gold_fct_invoices: create or replace transient table INVOICE_DB.PUBLIC.gold_fct_invoices
+    
+    
+    
+    
+    
+
+    as (
+
+SELECT
+    ingestion_id,
+    file_name,
+    json_extract_string(extracted_payload, '$.invoice_number') as invoice_number,
+    json_extract_string(extracted_payload, '$.vendor_name') as vendor_name,
+    json_extract_string(extracted_payload, '$.invoice_date') as invoice_date,
+    CAST(json_extract_string(extracted_payload, '$.total_amount') AS DOUBLE) as total_amount,
+    is_manual_override,
+    processed_at
+FROM INVOICE_DB.PUBLIC.silver_parsed_invoices
+WHERE is_validated = TRUE OR is_manual_override = TRUE
+    )
+
+/* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "snowflake_profile", "target_name": "dev", "node_id": "model.invoice_analytics.gold_fct_invoices"} */;
+[0m11:25:03.978382 [debug] [Thread-3 (]: Using snowflake connection "model.invoice_analytics.gold_quality_metrics"
+[0m11:25:03.979137 [debug] [Thread-3 (]: On model.invoice_analytics.gold_quality_metrics: create or replace transient table INVOICE_DB.PUBLIC.gold_quality_metrics
+    
+    
+    
+    
+    
+
+    as (
+
+SELECT
+    json_extract_string(extracted_payload, '$.vendor_name') as vendor_name,
+    COUNT(*) as total_records,
+    AVG(validation_score) as avg_validation_score,
+    SUM(CASE WHEN is_validated = TRUE THEN 1 ELSE 0 END) as valid_records_count,
+    SUM(CASE WHEN is_validated = FALSE THEN 1 ELSE 0 END) as failed_records_count
+FROM INVOICE_DB.PUBLIC.silver_parsed_invoices
+GROUP BY 1
+    )
+
+/* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "snowflake_profile", "target_name": "dev", "node_id": "model.invoice_analytics.gold_quality_metrics"} */;
+[0m11:25:03.980150 [debug] [Thread-3 (]: Opening a new connection, currently in state init
+[0m11:25:04.229118 [debug] [Thread-2 (]: Snowflake adapter: Snowflake query id: 01c5e1d9-0002-456d-000e-2a4e000bfb6e
+[0m11:25:04.229868 [debug] [Thread-2 (]: Snowflake adapter: Snowflake error: 000904 (42000): SQL compilation error: error line 11 at position 4
+invalid identifier 'INGESTION_ID'
+[0m11:25:04.241216 [debug] [Thread-2 (]: Database Error in model gold_fct_invoices (models/gold/gold_fct_invoices.sql)
+  000904 (42000): SQL compilation error: error line 11 at position 4
+  invalid identifier 'INGESTION_ID'
+  compiled code at target/run/invoice_analytics/models/gold/gold_fct_invoices.sql
+[0m11:25:04.244135 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'ea364bfb-2fe4-40bc-96dd-ee4840588c8f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x113751a70>]}
+[0m11:25:04.245234 [error] [Thread-2 (]: 1 of 2 ERROR creating sql table model PUBLIC.gold_fct_invoices ................. [[31mERROR[0m in 0.40s]
+[0m11:25:04.246307 [debug] [Thread-2 (]: Finished running node model.invoice_analytics.gold_fct_invoices
+[0m11:25:04.247238 [debug] [Thread-8 (]: Marking all children of 'model.invoice_analytics.gold_fct_invoices' to be skipped because of status 'error'.  Reason: Database Error in model gold_fct_invoices (models/gold/gold_fct_invoices.sql)
+  000904 (42000): SQL compilation error: error line 11 at position 4
+  invalid identifier 'INGESTION_ID'
+  compiled code at target/run/invoice_analytics/models/gold/gold_fct_invoices.sql.
+[0m11:25:04.566575 [debug] [Thread-3 (]: Snowflake adapter: Snowflake query id: 01c5e1d9-0002-456d-000e-2a4e000bfb72
+[0m11:25:04.567320 [debug] [Thread-3 (]: Snowflake adapter: Snowflake error: 000904 (42000): SQL compilation error: error line 11 at position 24
+invalid identifier 'EXTRACTED_PAYLOAD'
+[0m11:25:04.575657 [debug] [Thread-3 (]: Database Error in model gold_quality_metrics (models/gold/gold_quality_metrics.sql)
+  000904 (42000): SQL compilation error: error line 11 at position 24
+  invalid identifier 'EXTRACTED_PAYLOAD'
+  compiled code at target/run/invoice_analytics/models/gold/gold_quality_metrics.sql
+[0m11:25:04.576392 [debug] [Thread-3 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'ea364bfb-2fe4-40bc-96dd-ee4840588c8f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1263e8230>]}
+[0m11:25:04.577341 [error] [Thread-3 (]: 2 of 2 ERROR creating sql table model PUBLIC.gold_quality_metrics .............. [[31mERROR[0m in 0.73s]
+[0m11:25:04.578875 [debug] [Thread-3 (]: Finished running node model.invoice_analytics.gold_quality_metrics
+[0m11:25:04.580140 [debug] [Thread-8 (]: Marking all children of 'model.invoice_analytics.gold_quality_metrics' to be skipped because of status 'error'.  Reason: Database Error in model gold_quality_metrics (models/gold/gold_quality_metrics.sql)
+  000904 (42000): SQL compilation error: error line 11 at position 24
+  invalid identifier 'EXTRACTED_PAYLOAD'
+  compiled code at target/run/invoice_analytics/models/gold/gold_quality_metrics.sql.
+[0m11:25:04.582507 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m11:25:04.583084 [debug] [MainThread]: Connection 'model.invoice_analytics.gold_fct_invoices' was left open.
+[0m11:25:04.583591 [debug] [MainThread]: On model.invoice_analytics.gold_fct_invoices: Close
+[0m11:25:04.863533 [debug] [MainThread]: Connection 'model.invoice_analytics.gold_quality_metrics' was left open.
+[0m11:25:04.864286 [debug] [MainThread]: On model.invoice_analytics.gold_quality_metrics: Close
+[0m11:25:05.081411 [info ] [MainThread]: 
+[0m11:25:05.082103 [info ] [MainThread]: Finished running 2 table models in 0 hours 0 minutes and 3.26 seconds (3.26s).
+[0m11:25:05.083626 [debug] [MainThread]: Command end result
+[0m11:25:05.142809 [debug] [MainThread]: Wrote artifact WritableManifest to /Users/dev/Downloads/Data/dbt_project/target/manifest.json
+[0m11:25:05.147120 [debug] [MainThread]: Wrote artifact SemanticManifest to /Users/dev/Downloads/Data/dbt_project/target/semantic_manifest.json
+[0m11:25:05.151042 [debug] [MainThread]: Wrote artifact OsiDocument to /Users/dev/Downloads/Data/dbt_project/target/osi_document.json
+[0m11:25:05.162997 [debug] [MainThread]: Wrote artifact RunExecutionResult to /Users/dev/Downloads/Data/dbt_project/target/run_results.json
+[0m11:25:05.163547 [info ] [MainThread]: 
+[0m11:25:05.164150 [info ] [MainThread]: [31mCompleted with 2 errors, 0 partial successes, and 0 warnings:[0m
+[0m11:25:05.164838 [info ] [MainThread]: 
+[0m11:25:05.165622 [error] [MainThread]: [[31mERROR[0m]: in model gold_fct_invoices (models/gold/gold_fct_invoices.sql)
+[0m11:25:05.166331 [error] [MainThread]:   Database Error in model gold_fct_invoices (models/gold/gold_fct_invoices.sql)
+  000904 (42000): SQL compilation error: error line 11 at position 4
+  invalid identifier 'INGESTION_ID'
+  compiled code at target/run/invoice_analytics/models/gold/gold_fct_invoices.sql
+[0m11:25:05.166893 [info ] [MainThread]: 
+[0m11:25:05.167617 [info ] [MainThread]:   compiled code at target/compiled/invoice_analytics/models/gold/gold_fct_invoices.sql
+[0m11:25:05.168243 [info ] [MainThread]: 
+[0m11:25:05.169190 [error] [MainThread]: [[31mERROR[0m]: in model gold_quality_metrics (models/gold/gold_quality_metrics.sql)
+[0m11:25:05.170118 [error] [MainThread]:   Database Error in model gold_quality_metrics (models/gold/gold_quality_metrics.sql)
+  000904 (42000): SQL compilation error: error line 11 at position 24
+  invalid identifier 'EXTRACTED_PAYLOAD'
+  compiled code at target/run/invoice_analytics/models/gold/gold_quality_metrics.sql
+[0m11:25:05.170694 [info ] [MainThread]: 
+[0m11:25:05.171320 [info ] [MainThread]:   compiled code at target/compiled/invoice_analytics/models/gold/gold_quality_metrics.sql
+[0m11:25:05.171842 [info ] [MainThread]: 
+[0m11:25:05.172408 [info ] [MainThread]: Done. PASS=0 WARN=0 ERROR=2 SKIP=0 NO-OP=0 REUSED=0 TOTAL=2
+[0m11:25:05.186579 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": false, "command_wall_clock_time": 9.64464, "process_in_blocks": "0", "process_kernel_time": 0.95627, "process_mem_max_rss": "249286656", "process_out_blocks": "0", "process_user_time": 8.301616}
+[0m11:25:05.187395 [debug] [MainThread]: Command `dbt run` failed at 11:25:05.187226 after 9.65 seconds
+[0m11:25:05.188020 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1260ba5d0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x126160550>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x114c48750>]}
+[0m11:25:05.188647 [debug] [MainThread]: Flushing usage events
+[0m11:25:06.914206 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m11:25:45.152732 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10ace8440>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10c302710>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10c302990>]}
+
+
+============================== 11:25:45.159694 | 01fc9f81-89b7-4d72-82f9-d6f0f592096a ==============================
+[0m11:25:45.159694 [info ] [MainThread]: Running with dbt=1.12.0
+[0m11:25:45.160629 [debug] [MainThread]: running dbt with arguments {'target_path': 'None', 'invocation_command': 'dbt run --profiles-dir .', 'version_check': 'True', 'debug': 'False', 'partial_parse': 'True', 'fail_fast': 'False', 'send_anonymous_usage_stats': 'True', 'printer_width': '80', 'introspect': 'True', 'use_colors': 'True', 'hints_enabled': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'write_json': 'True', 'log_path': '/Users/dev/Downloads/Data/dbt_project/logs', 'log_format': 'default', 'empty': 'False', 'no_print': 'None', 'warn_error': 'None', 'quiet': 'False', 'static_parser': 'True', 'use_experimental_parser': 'False', 'profiles_dir': '.', 'log_cache_events': 'False', 'indirect_selection': 'eager', 'maximum_seed_size_mib': '1', 'cache_selected_only': 'False'}
+[0m11:25:46.408662 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m11:25:46.409397 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m11:25:46.409973 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m11:25:46.820693 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '01fc9f81-89b7-4d72-82f9-d6f0f592096a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x119ac2b10>]}
+[0m11:25:46.942173 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '01fc9f81-89b7-4d72-82f9-d6f0f592096a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x119f63680>]}
+[0m11:25:46.943593 [info ] [MainThread]: Registered adapter: snowflake=1.12.0
+[0m11:25:47.127847 [debug] [MainThread]: checksum: 873fdb072b11a2d3b9a9b24c47fb5b5b6b67a9e90d0272e6d736d9f655e7024c, vars: {}, profile: snowflake_profile, target: dev, version: 1.12.0
+[0m11:25:47.386679 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 3 files changed.
+[0m11:25:47.388177 [debug] [MainThread]: Partial parsing: updated file: invoice_analytics://models/gold/schema.yml
+[0m11:25:47.388846 [debug] [MainThread]: Partial parsing: updated file: invoice_analytics://models/gold/gold_fct_invoices.sql
+[0m11:25:47.389442 [debug] [MainThread]: Partial parsing: updated file: invoice_analytics://models/gold/gold_quality_metrics.sql
+[0m11:25:48.719645 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '01fc9f81-89b7-4d72-82f9-d6f0f592096a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x11d661950>]}
+[0m11:25:48.900300 [debug] [MainThread]: Wrote artifact WritableManifest to /Users/dev/Downloads/Data/dbt_project/target/manifest.json
+[0m11:25:48.904864 [debug] [MainThread]: Wrote artifact SemanticManifest to /Users/dev/Downloads/Data/dbt_project/target/semantic_manifest.json
+[0m11:25:48.929043 [debug] [MainThread]: Wrote artifact OsiDocument to /Users/dev/Downloads/Data/dbt_project/target/osi_document.json
+[0m11:25:48.942120 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '01fc9f81-89b7-4d72-82f9-d6f0f592096a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x11d935a90>]}
+[0m11:25:48.942901 [info ] [MainThread]: Found 2 models, 4 data tests, 1 source, 545 macros
+[0m11:25:48.943504 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '01fc9f81-89b7-4d72-82f9-d6f0f592096a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x11daa75b0>]}
+[0m11:25:48.947171 [info ] [MainThread]: 
+[0m11:25:48.947879 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m11:25:48.948564 [info ] [MainThread]: 
+[0m11:25:48.949472 [debug] [MainThread]: Acquiring new snowflake connection 'master'
+[0m11:25:48.956963 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_INVOICE_DB'
+[0m11:25:48.978420 [debug] [ThreadPool]: Using snowflake connection "list_INVOICE_DB"
+[0m11:25:48.979039 [debug] [ThreadPool]: On list_INVOICE_DB: show terse schemas in database INVOICE_DB
+    limit 10000
+/* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "snowflake_profile", "target_name": "dev", "connection_name": "list_INVOICE_DB"} */
+[0m11:25:48.979538 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m11:25:50.012043 [debug] [ThreadPool]: SQL status: SUCCESS 2 in 1.032 seconds
+[0m11:25:50.015859 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_INVOICE_DB, now list_INVOICE_DB_PUBLIC)
+[0m11:25:50.034763 [debug] [ThreadPool]: Using snowflake connection "list_INVOICE_DB_PUBLIC"
+[0m11:25:50.035358 [debug] [ThreadPool]: On list_INVOICE_DB_PUBLIC: show objects in INVOICE_DB.PUBLIC
+    limit 10000
+    
+
+/* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "snowflake_profile", "target_name": "dev", "connection_name": "list_INVOICE_DB_PUBLIC"} */;
+[0m11:25:50.189095 [debug] [ThreadPool]: SQL status: SUCCESS 8 in 0.153 seconds
+[0m11:25:50.198579 [debug] [ThreadPool]: Using snowflake connection "list_INVOICE_DB_PUBLIC"
+[0m11:25:50.199176 [debug] [ThreadPool]: On list_INVOICE_DB_PUBLIC: show user functions in INVOICE_DB.PUBLIC
+/* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "snowflake_profile", "target_name": "dev", "connection_name": "list_INVOICE_DB_PUBLIC"} */
+[0m11:25:50.307244 [debug] [ThreadPool]: SQL status: SUCCESS 0 in 0.107 seconds
+[0m11:25:50.312427 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '01fc9f81-89b7-4d72-82f9-d6f0f592096a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1197c6270>]}
+[0m11:25:50.316143 [debug] [Thread-2 (]: Began running node model.invoice_analytics.gold_fct_invoices
+[0m11:25:50.317636 [info ] [Thread-2 (]: 1 of 2 START sql table model PUBLIC.gold_fct_invoices .......................... [RUN]
+[0m11:25:50.318407 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly list_INVOICE_DB_PUBLIC, now model.invoice_analytics.gold_fct_invoices)
+[0m11:25:50.316850 [debug] [Thread-3 (]: Began running node model.invoice_analytics.gold_quality_metrics
+[0m11:25:50.319805 [info ] [Thread-3 (]: 2 of 2 START sql table model PUBLIC.gold_quality_metrics ....................... [RUN]
+[0m11:25:50.320674 [debug] [Thread-3 (]: Acquiring new snowflake connection 'model.invoice_analytics.gold_quality_metrics'
+[0m11:25:50.321284 [debug] [Thread-3 (]: Began compiling node model.invoice_analytics.gold_quality_metrics
+[0m11:25:50.319046 [debug] [Thread-2 (]: Began compiling node model.invoice_analytics.gold_fct_invoices
+[0m11:25:50.335032 [debug] [Thread-2 (]: Writing injected SQL for node "model.invoice_analytics.gold_fct_invoices"
+[0m11:25:50.332059 [debug] [Thread-3 (]: Writing injected SQL for node "model.invoice_analytics.gold_quality_metrics"
+[0m11:25:50.336159 [debug] [Thread-2 (]: Began executing node model.invoice_analytics.gold_fct_invoices
+[0m11:25:50.343108 [debug] [Thread-3 (]: Began executing node model.invoice_analytics.gold_quality_metrics
+[0m11:25:50.439751 [debug] [Thread-2 (]: Writing runtime sql for node "model.invoice_analytics.gold_fct_invoices"
+[0m11:25:50.440356 [debug] [Thread-3 (]: Writing runtime sql for node "model.invoice_analytics.gold_quality_metrics"
+[0m11:25:50.442184 [debug] [Thread-3 (]: Using snowflake connection "model.invoice_analytics.gold_quality_metrics"
+[0m11:25:50.442823 [debug] [Thread-3 (]: On model.invoice_analytics.gold_quality_metrics: create or replace transient table INVOICE_DB.PUBLIC.gold_quality_metrics
+    
+    
+    
+    
+    
+
+    as (
+
+SELECT
+    VENDOR_NAME,
+    COUNT(*) as TOTAL_RECORDS,
+    AVG(VALIDATION_SCORE) as AVG_VALIDATION_SCORE,
+    SUM(CASE WHEN IS_VALIDATED = TRUE THEN 1 ELSE 0 END) as VALID_RECORDS_COUNT,
+    SUM(CASE WHEN IS_VALIDATED = FALSE THEN 1 ELSE 0 END) as FAILED_RECORDS_COUNT
+FROM INVOICE_DB.PUBLIC.SILVER_PARSED_INVOICES
+GROUP BY 1
+    )
+
+/* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "snowflake_profile", "target_name": "dev", "node_id": "model.invoice_analytics.gold_quality_metrics"} */;
+[0m11:25:50.443431 [debug] [Thread-3 (]: Opening a new connection, currently in state init
+[0m11:25:50.446953 [debug] [Thread-2 (]: Using snowflake connection "model.invoice_analytics.gold_fct_invoices"
+[0m11:25:50.447641 [debug] [Thread-2 (]: On model.invoice_analytics.gold_fct_invoices: create or replace transient table INVOICE_DB.PUBLIC.gold_fct_invoices
+    
+    
+    
+    
+    
+
+    as (
+
+SELECT
+    RAW_ID,
+    FILE_NAME,
+    INVOICE_NUMBER,
+    VENDOR_NAME,
+    INVOICE_DATE,
+    TOTAL_AMOUNT,
+    IS_MANUAL_OVERRIDE,
+    PROCESSED_AT
+FROM INVOICE_DB.PUBLIC.SILVER_PARSED_INVOICES
+WHERE IS_VALIDATED = TRUE OR IS_MANUAL_OVERRIDE = TRUE
+    )
+
+/* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "snowflake_profile", "target_name": "dev", "node_id": "model.invoice_analytics.gold_fct_invoices"} */;
+[0m11:25:51.949388 [debug] [Thread-2 (]: SQL status: SUCCESS 3 in 1.501 seconds
+[0m11:25:51.956276 [debug] [Thread-3 (]: SQL status: SUCCESS 4 in 1.513 seconds
+[0m11:25:52.014724 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '01fc9f81-89b7-4d72-82f9-d6f0f592096a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x11ddd62d0>]}
+[0m11:25:52.016376 [info ] [Thread-2 (]: 1 of 2 OK created sql table model PUBLIC.gold_fct_invoices ..................... [[32mSUCCESS 3[0m in 1.69s]
+[0m11:25:52.015408 [debug] [Thread-3 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '01fc9f81-89b7-4d72-82f9-d6f0f592096a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10ae7da70>]}
+[0m11:25:52.018438 [info ] [Thread-3 (]: 2 of 2 OK created sql table model PUBLIC.gold_quality_metrics .................. [[32mSUCCESS 4[0m in 1.69s]
+[0m11:25:52.019437 [debug] [Thread-3 (]: Finished running node model.invoice_analytics.gold_quality_metrics
+[0m11:25:52.017407 [debug] [Thread-2 (]: Finished running node model.invoice_analytics.gold_fct_invoices
+[0m11:25:52.021784 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m11:25:52.022307 [debug] [MainThread]: Connection 'model.invoice_analytics.gold_fct_invoices' was left open.
+[0m11:25:52.022827 [debug] [MainThread]: On model.invoice_analytics.gold_fct_invoices: Close
+[0m11:25:52.197016 [debug] [MainThread]: Connection 'model.invoice_analytics.gold_quality_metrics' was left open.
+[0m11:25:52.197752 [debug] [MainThread]: On model.invoice_analytics.gold_quality_metrics: Close
+[0m11:25:52.369628 [info ] [MainThread]: 
+[0m11:25:52.370290 [info ] [MainThread]: Finished running 2 table models in 0 hours 0 minutes and 3.42 seconds (3.42s).
+[0m11:25:52.371756 [debug] [MainThread]: Command end result
+[0m11:25:52.429761 [debug] [MainThread]: Wrote artifact WritableManifest to /Users/dev/Downloads/Data/dbt_project/target/manifest.json
+[0m11:25:52.433863 [debug] [MainThread]: Wrote artifact SemanticManifest to /Users/dev/Downloads/Data/dbt_project/target/semantic_manifest.json
+[0m11:25:52.438083 [debug] [MainThread]: Wrote artifact OsiDocument to /Users/dev/Downloads/Data/dbt_project/target/osi_document.json
+[0m11:25:52.450752 [debug] [MainThread]: Wrote artifact RunExecutionResult to /Users/dev/Downloads/Data/dbt_project/target/run_results.json
+[0m11:25:52.451298 [info ] [MainThread]: 
+[0m11:25:52.451906 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m11:25:52.452431 [info ] [MainThread]: 
+[0m11:25:52.453010 [info ] [MainThread]: Done. PASS=2 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=2
+[0m11:25:52.459122 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": true, "command_wall_clock_time": 7.526335, "process_in_blocks": "0", "process_kernel_time": 0.668098, "process_mem_max_rss": "250494976", "process_out_blocks": "0", "process_user_time": 6.523594}
+[0m11:25:52.459962 [debug] [MainThread]: Command `dbt run` succeeded at 11:25:52.459794 after 7.53 seconds
+[0m11:25:52.460713 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x119e69630>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x11dbd6a80>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x11daf83d0>]}
+[0m11:25:52.461326 [debug] [MainThread]: Flushing usage events
+[0m11:25:54.321617 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m11:26:12.039230 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x105930440>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x106ef2710>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x106ef2990>]}
+
+
+============================== 11:26:12.046475 | 5736b927-2316-4bd9-b3cd-045ce353b89d ==============================
+[0m11:26:12.046475 [info ] [MainThread]: Running with dbt=1.12.0
+[0m11:26:12.047455 [debug] [MainThread]: running dbt with arguments {'invocation_command': 'dbt test --profiles-dir .', 'use_experimental_parser': 'False', 'hints_enabled': 'True', 'cache_selected_only': 'False', 'use_colors': 'True', 'printer_width': '80', 'debug': 'False', 'profiles_dir': '.', 'maximum_seed_size_mib': '1', 'quiet': 'False', 'static_parser': 'True', 'fail_fast': 'False', 'indirect_selection': 'eager', 'partial_parse': 'True', 'log_path': '/Users/dev/Downloads/Data/dbt_project/logs', 'no_print': 'None', 'log_cache_events': 'False', 'empty': 'None', 'introspect': 'True', 'version_check': 'True', 'warn_error': 'None', 'write_json': 'True', 'send_anonymous_usage_stats': 'True', 'log_format': 'default', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])'}
+[0m11:26:13.300548 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m11:26:13.301327 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m11:26:13.301909 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m11:26:13.714080 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '5736b927-2316-4bd9-b3cd-045ce353b89d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1146eab10>]}
+[0m11:26:13.836142 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '5736b927-2316-4bd9-b3cd-045ce353b89d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x114b13680>]}
+[0m11:26:13.837549 [info ] [MainThread]: Registered adapter: snowflake=1.12.0
+[0m11:26:14.024281 [debug] [MainThread]: checksum: 873fdb072b11a2d3b9a9b24c47fb5b5b6b67a9e90d0272e6d736d9f655e7024c, vars: {}, profile: snowflake_profile, target: dev, version: 1.12.0
+[0m11:26:14.292459 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m11:26:14.293096 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m11:26:14.293709 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m11:26:14.310124 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '5736b927-2316-4bd9-b3cd-045ce353b89d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x118210650>]}
+[0m11:26:14.579429 [debug] [MainThread]: Wrote artifact WritableManifest to /Users/dev/Downloads/Data/dbt_project/target/manifest.json
+[0m11:26:14.584476 [debug] [MainThread]: Wrote artifact SemanticManifest to /Users/dev/Downloads/Data/dbt_project/target/semantic_manifest.json
+[0m11:26:14.608799 [debug] [MainThread]: Wrote artifact OsiDocument to /Users/dev/Downloads/Data/dbt_project/target/osi_document.json
+[0m11:26:14.639546 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '5736b927-2316-4bd9-b3cd-045ce353b89d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x11827ea80>]}
+[0m11:26:14.640262 [info ] [MainThread]: Found 2 models, 4 data tests, 1 source, 545 macros
+[0m11:26:14.640832 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '5736b927-2316-4bd9-b3cd-045ce353b89d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1182af5b0>]}
+[0m11:26:14.644343 [info ] [MainThread]: 
+[0m11:26:14.644947 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m11:26:14.645804 [info ] [MainThread]: 
+[0m11:26:14.647092 [debug] [MainThread]: Acquiring new snowflake connection 'master'
+[0m11:26:14.654799 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_INVOICE_DB_PUBLIC'
+[0m11:26:14.690642 [debug] [ThreadPool]: Using snowflake connection "list_INVOICE_DB_PUBLIC"
+[0m11:26:14.691252 [debug] [ThreadPool]: On list_INVOICE_DB_PUBLIC: show objects in INVOICE_DB.PUBLIC
+    limit 10000
+    
+
+/* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "snowflake_profile", "target_name": "dev", "connection_name": "list_INVOICE_DB_PUBLIC"} */;
+[0m11:26:14.691770 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m11:26:15.853854 [debug] [ThreadPool]: SQL status: SUCCESS 10 in 1.162 seconds
+[0m11:26:15.863018 [debug] [ThreadPool]: Using snowflake connection "list_INVOICE_DB_PUBLIC"
+[0m11:26:15.863605 [debug] [ThreadPool]: On list_INVOICE_DB_PUBLIC: show user functions in INVOICE_DB.PUBLIC
+/* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "snowflake_profile", "target_name": "dev", "connection_name": "list_INVOICE_DB_PUBLIC"} */
+[0m11:26:15.982758 [debug] [ThreadPool]: SQL status: SUCCESS 0 in 0.119 seconds
+[0m11:26:15.988419 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '5736b927-2316-4bd9-b3cd-045ce353b89d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x114fa3c70>]}
+[0m11:26:15.991865 [debug] [Thread-2 (]: Began running node test.invoice_analytics.not_null_gold_fct_invoices_INVOICE_NUMBER.6c9913810d
+[0m11:26:15.993741 [info ] [Thread-2 (]: 1 of 4 START test not_null_gold_fct_invoices_INVOICE_NUMBER .................... [RUN]
+[0m11:26:15.993136 [debug] [Thread-5 (]: Began running node test.invoice_analytics.unique_gold_fct_invoices_RAW_ID.21b5d8556b
+[0m11:26:15.995994 [info ] [Thread-5 (]: 4 of 4 START test unique_gold_fct_invoices_RAW_ID .............................. [RUN]
+[0m11:26:15.992535 [debug] [Thread-3 (]: Began running node test.invoice_analytics.not_null_gold_fct_invoices_RAW_ID.c316a73383
+[0m11:26:15.995236 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly list_INVOICE_DB_PUBLIC, now test.invoice_analytics.not_null_gold_fct_invoices_INVOICE_NUMBER.6c9913810d)
+[0m11:26:15.994442 [debug] [Thread-4 (]: Began running node test.invoice_analytics.not_null_gold_quality_metrics_VENDOR_NAME.a63e35c2ac
+[0m11:26:15.996874 [debug] [Thread-5 (]: Acquiring new snowflake connection 'test.invoice_analytics.unique_gold_fct_invoices_RAW_ID.21b5d8556b'
+[0m11:26:15.997664 [info ] [Thread-3 (]: 2 of 4 START test not_null_gold_fct_invoices_RAW_ID ............................ [RUN]
+[0m11:26:15.999171 [debug] [Thread-2 (]: Began compiling node test.invoice_analytics.not_null_gold_fct_invoices_INVOICE_NUMBER.6c9913810d
+[0m11:26:15.999949 [info ] [Thread-4 (]: 3 of 4 START test not_null_gold_quality_metrics_VENDOR_NAME .................... [RUN]
+[0m11:26:16.000661 [debug] [Thread-5 (]: Began compiling node test.invoice_analytics.unique_gold_fct_invoices_RAW_ID.21b5d8556b
+[0m11:26:16.001585 [debug] [Thread-3 (]: Acquiring new snowflake connection 'test.invoice_analytics.not_null_gold_fct_invoices_RAW_ID.c316a73383'
+[0m11:26:16.012940 [debug] [Thread-4 (]: Acquiring new snowflake connection 'test.invoice_analytics.not_null_gold_quality_metrics_VENDOR_NAME.a63e35c2ac'
+[0m11:26:16.043201 [debug] [Thread-2 (]: Writing injected SQL for node "test.invoice_analytics.not_null_gold_fct_invoices_INVOICE_NUMBER.6c9913810d"
+[0m11:26:16.043848 [debug] [Thread-3 (]: Began compiling node test.invoice_analytics.not_null_gold_fct_invoices_RAW_ID.c316a73383
+[0m11:26:16.046279 [debug] [Thread-5 (]: Writing injected SQL for node "test.invoice_analytics.unique_gold_fct_invoices_RAW_ID.21b5d8556b"
+[0m11:26:16.046920 [debug] [Thread-4 (]: Began compiling node test.invoice_analytics.not_null_gold_quality_metrics_VENDOR_NAME.a63e35c2ac
+[0m11:26:16.063978 [debug] [Thread-2 (]: Began executing node test.invoice_analytics.not_null_gold_fct_invoices_INVOICE_NUMBER.6c9913810d
+[0m11:26:16.056698 [debug] [Thread-3 (]: Writing injected SQL for node "test.invoice_analytics.not_null_gold_fct_invoices_RAW_ID.c316a73383"
+[0m11:26:16.073645 [debug] [Thread-4 (]: Writing injected SQL for node "test.invoice_analytics.not_null_gold_quality_metrics_VENDOR_NAME.a63e35c2ac"
+[0m11:26:16.080488 [debug] [Thread-5 (]: Began executing node test.invoice_analytics.unique_gold_fct_invoices_RAW_ID.21b5d8556b
+[0m11:26:16.119874 [debug] [Thread-2 (]: Writing runtime sql for node "test.invoice_analytics.not_null_gold_fct_invoices_INVOICE_NUMBER.6c9913810d"
+[0m11:26:16.120646 [debug] [Thread-4 (]: Began executing node test.invoice_analytics.not_null_gold_quality_metrics_VENDOR_NAME.a63e35c2ac
+[0m11:26:16.132649 [debug] [Thread-4 (]: Writing runtime sql for node "test.invoice_analytics.not_null_gold_quality_metrics_VENDOR_NAME.a63e35c2ac"
+[0m11:26:16.133339 [debug] [Thread-3 (]: Began executing node test.invoice_analytics.not_null_gold_fct_invoices_RAW_ID.c316a73383
+[0m11:26:16.129558 [debug] [Thread-5 (]: Writing runtime sql for node "test.invoice_analytics.unique_gold_fct_invoices_RAW_ID.21b5d8556b"
+[0m11:26:16.136546 [debug] [Thread-3 (]: Writing runtime sql for node "test.invoice_analytics.not_null_gold_fct_invoices_RAW_ID.c316a73383"
+[0m11:26:16.138270 [debug] [Thread-2 (]: Using snowflake connection "test.invoice_analytics.not_null_gold_fct_invoices_INVOICE_NUMBER.6c9913810d"
+[0m11:26:16.139003 [debug] [Thread-2 (]: On test.invoice_analytics.not_null_gold_fct_invoices_INVOICE_NUMBER.6c9913810d: select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select INVOICE_NUMBER
+from INVOICE_DB.PUBLIC.gold_fct_invoices
+where INVOICE_NUMBER is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+/* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "snowflake_profile", "target_name": "dev", "node_id": "test.invoice_analytics.not_null_gold_fct_invoices_INVOICE_NUMBER.6c9913810d"} */
+[0m11:26:16.141392 [debug] [Thread-3 (]: Using snowflake connection "test.invoice_analytics.not_null_gold_fct_invoices_RAW_ID.c316a73383"
+[0m11:26:16.140066 [debug] [Thread-4 (]: Using snowflake connection "test.invoice_analytics.not_null_gold_quality_metrics_VENDOR_NAME.a63e35c2ac"
+[0m11:26:16.142527 [debug] [Thread-5 (]: Using snowflake connection "test.invoice_analytics.unique_gold_fct_invoices_RAW_ID.21b5d8556b"
+[0m11:26:16.143102 [debug] [Thread-3 (]: On test.invoice_analytics.not_null_gold_fct_invoices_RAW_ID.c316a73383: select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select RAW_ID
+from INVOICE_DB.PUBLIC.gold_fct_invoices
+where RAW_ID is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+/* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "snowflake_profile", "target_name": "dev", "node_id": "test.invoice_analytics.not_null_gold_fct_invoices_RAW_ID.c316a73383"} */
+[0m11:26:16.144714 [debug] [Thread-4 (]: On test.invoice_analytics.not_null_gold_quality_metrics_VENDOR_NAME.a63e35c2ac: select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select VENDOR_NAME
+from INVOICE_DB.PUBLIC.gold_quality_metrics
+where VENDOR_NAME is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+/* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "snowflake_profile", "target_name": "dev", "node_id": "test.invoice_analytics.not_null_gold_quality_metrics_VENDOR_NAME.a63e35c2ac"} */
+[0m11:26:16.145567 [debug] [Thread-5 (]: On test.invoice_analytics.unique_gold_fct_invoices_RAW_ID.21b5d8556b: select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    RAW_ID as unique_field,
+    count(*) as n_records
+
+from INVOICE_DB.PUBLIC.gold_fct_invoices
+where RAW_ID is not null
+group by RAW_ID
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+/* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "snowflake_profile", "target_name": "dev", "node_id": "test.invoice_analytics.unique_gold_fct_invoices_RAW_ID.21b5d8556b"} */
+[0m11:26:16.146605 [debug] [Thread-3 (]: Opening a new connection, currently in state init
+[0m11:26:16.147460 [debug] [Thread-4 (]: Opening a new connection, currently in state init
+[0m11:26:16.148239 [debug] [Thread-5 (]: Opening a new connection, currently in state init
+[0m11:26:16.433289 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.293 seconds
+[0m11:26:16.448189 [info ] [Thread-2 (]: 1 of 4 PASS not_null_gold_fct_invoices_INVOICE_NUMBER .......................... [[32mPASS[0m in 0.45s]
+[0m11:26:16.449259 [debug] [Thread-2 (]: Finished running node test.invoice_analytics.not_null_gold_fct_invoices_INVOICE_NUMBER.6c9913810d
+[0m11:26:16.961066 [debug] [Thread-4 (]: SQL status: SUCCESS 1 in 0.813 seconds
+[0m11:26:16.964636 [info ] [Thread-4 (]: 3 of 4 PASS not_null_gold_quality_metrics_VENDOR_NAME .......................... [[32mPASS[0m in 0.95s]
+[0m11:26:16.965701 [debug] [Thread-4 (]: Finished running node test.invoice_analytics.not_null_gold_quality_metrics_VENDOR_NAME.a63e35c2ac
+[0m11:26:17.028945 [debug] [Thread-5 (]: SQL status: SUCCESS 1 in 0.881 seconds
+[0m11:26:17.032229 [info ] [Thread-5 (]: 4 of 4 PASS unique_gold_fct_invoices_RAW_ID .................................... [[32mPASS[0m in 1.04s]
+[0m11:26:17.033299 [debug] [Thread-5 (]: Finished running node test.invoice_analytics.unique_gold_fct_invoices_RAW_ID.21b5d8556b
+[0m11:26:17.099031 [debug] [Thread-3 (]: SQL status: SUCCESS 1 in 0.952 seconds
+[0m11:26:17.102207 [info ] [Thread-3 (]: 2 of 4 PASS not_null_gold_fct_invoices_RAW_ID .................................. [[32mPASS[0m in 1.10s]
+[0m11:26:17.103376 [debug] [Thread-3 (]: Finished running node test.invoice_analytics.not_null_gold_fct_invoices_RAW_ID.c316a73383
+[0m11:26:17.105497 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m11:26:17.106013 [debug] [MainThread]: Connection 'test.invoice_analytics.not_null_gold_fct_invoices_INVOICE_NUMBER.6c9913810d' was left open.
+[0m11:26:17.106523 [debug] [MainThread]: On test.invoice_analytics.not_null_gold_fct_invoices_INVOICE_NUMBER.6c9913810d: Close
+[0m11:26:17.289151 [debug] [MainThread]: Connection 'test.invoice_analytics.unique_gold_fct_invoices_RAW_ID.21b5d8556b' was left open.
+[0m11:26:17.289884 [debug] [MainThread]: On test.invoice_analytics.unique_gold_fct_invoices_RAW_ID.21b5d8556b: Close
+[0m11:26:17.600809 [debug] [MainThread]: Connection 'test.invoice_analytics.not_null_gold_fct_invoices_RAW_ID.c316a73383' was left open.
+[0m11:26:17.601496 [debug] [MainThread]: On test.invoice_analytics.not_null_gold_fct_invoices_RAW_ID.c316a73383: Close
+[0m11:26:17.964934 [debug] [MainThread]: Connection 'test.invoice_analytics.not_null_gold_quality_metrics_VENDOR_NAME.a63e35c2ac' was left open.
+[0m11:26:17.965592 [debug] [MainThread]: On test.invoice_analytics.not_null_gold_quality_metrics_VENDOR_NAME.a63e35c2ac: Close
+[0m11:26:18.158943 [info ] [MainThread]: 
+[0m11:26:18.159659 [info ] [MainThread]: Finished running 4 data tests in 0 hours 0 minutes and 3.51 seconds (3.51s).
+[0m11:26:18.162039 [debug] [MainThread]: Command end result
+[0m11:26:18.220319 [debug] [MainThread]: Wrote artifact WritableManifest to /Users/dev/Downloads/Data/dbt_project/target/manifest.json
+[0m11:26:18.224338 [debug] [MainThread]: Wrote artifact SemanticManifest to /Users/dev/Downloads/Data/dbt_project/target/semantic_manifest.json
+[0m11:26:18.228325 [debug] [MainThread]: Wrote artifact OsiDocument to /Users/dev/Downloads/Data/dbt_project/target/osi_document.json
+[0m11:26:18.242584 [debug] [MainThread]: Wrote artifact RunExecutionResult to /Users/dev/Downloads/Data/dbt_project/target/run_results.json
+[0m11:26:18.243147 [info ] [MainThread]: 
+[0m11:26:18.243752 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m11:26:18.244370 [info ] [MainThread]: 
+[0m11:26:18.245347 [info ] [MainThread]: Done. PASS=4 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=4
+[0m11:26:18.251571 [debug] [MainThread]: Resource report: {"command_name": "test", "command_success": true, "command_wall_clock_time": 6.434859, "process_in_blocks": "0", "process_kernel_time": 0.671457, "process_mem_max_rss": "245997568", "process_out_blocks": "0", "process_user_time": 5.505058}
+[0m11:26:18.252584 [debug] [MainThread]: Command `dbt test` succeeded at 11:26:18.252366 after 6.44 seconds
+[0m11:26:18.253321 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x118691b50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x118617c20>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x118617490>]}
+[0m11:26:18.253929 [debug] [MainThread]: Flushing usage events
+[0m11:26:19.204840 [debug] [MainThread]: An error was encountered while trying to flush usage events

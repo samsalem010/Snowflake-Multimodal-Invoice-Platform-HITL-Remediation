@@ -1,0 +1,13 @@
+snowflake_profile:
+  target: dev
+  outputs:
+    dev:
+      type: snowflake
+      account: HBTQWPP-LA77528
+      user: Tahariz1
+      password: Taharizwan1234
+      role: ACCOUNTADMIN
+      database: INVOICE_DB
+      warehouse: COMPUTE_WH
+      schema: PUBLIC
+      threads: 4

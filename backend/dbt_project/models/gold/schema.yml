@@ -1,0 +1,30 @@
+version: 2
+
+sources:
+  - name: snowflake_schema
+    database: INVOICE_DB
+    schema: PUBLIC
+    tables:
+      - name: SILVER_PARSED_INVOICES
+
+models:
+  - name: gold_fct_invoices
+    description: "100% Validated and Manually Remediated Invoice Fact Table"
+    columns:
+      - name: RAW_ID
+        description: "Primary key for invoice records"
+        tests:
+          - unique
+          - not_null
+      - name: INVOICE_NUMBER
+        description: "Extracted invoice identifier"
+        tests:
+          - not_null
+
+  - name: gold_quality_metrics
+    description: "Data Quality Metrics and Aggregated Pass Rates by Vendor"
+    columns:
+      - name: VENDOR_NAME
+        description: "Vendor name"
+        tests:
+          - not_null

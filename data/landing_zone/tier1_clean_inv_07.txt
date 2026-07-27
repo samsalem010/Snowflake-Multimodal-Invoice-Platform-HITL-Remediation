@@ -1,0 +1,14 @@
+==================================================
+INVOICE: INV-4322
+Vendor Name: Acme Corp
+Invoice Date: 2026-06-24
+==================================================
+Line Items:
+1. Software License Subscription - Qty: 1 - Price: $2517.82
+2. Premium Technical Support     - Qty: 1 - Price: $1079.06
+
+--------------------------------------------------
+Total Amount Due: $3596.88
+Payment Terms: Net 30
+Thank you for your business!
+==================================================

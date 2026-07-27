@@ -1,0 +1,14 @@
+==================================================
+INVOICE: INV-3368
+Vendor Name: CloudScale AI
+Invoice Date: 2026-07-02
+==================================================
+Line Items:
+1. Software License Subscription - Qty: 1 - Price: $501.23
+2. Premium Technical Support     - Qty: 1 - Price: $214.81
+
+--------------------------------------------------
+Total Amount Due: $716.05
+Payment Terms: Net 30
+Thank you for your business!
+==================================================

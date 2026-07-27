@@ -1,0 +1,14 @@
+==================================================
+INVOICE: INV-7154
+Vendor Name: Nexus Tech
+Invoice Date: 2026-06-22
+==================================================
+Line Items:
+1. Software License Subscription - Qty: 1 - Price: $1269.76
+2. Premium Technical Support     - Qty: 1 - Price: $544.18
+
+--------------------------------------------------
+Total Amount Due: $1813.94
+Payment Terms: Net 30
+Thank you for your business!
+==================================================
